@@ -1,0 +1,6 @@
+{
+  "textModel": "gemini-4-hydrogen",
+  "ttsModel": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "style": "เล่าเรื่องภาษาไทยให้เพื่อนฟัง น้ำเสียงเป็นธรรมชาติ จังหวะกระชับ ชัดทุกคำ ไม่เติมคำ"
+}

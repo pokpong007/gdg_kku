@@ -1,0 +1,14 @@
+node_modules/
+output/
+input/voice/*.wav
+previous-*.json
+.env*
+client*.json
+*token*.json
+.DS_Store
+
+.rainlab/
+*.key
+youtube-UC*.json
+
+*.[mM][pP]4
